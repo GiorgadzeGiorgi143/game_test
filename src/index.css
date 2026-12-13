@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sun-gold: #E09F3E;
+  --color-bark-ink: #3D2B1F;
+  --color-sky-wash: #EAF3F5;
+
+  --color-light-primary: #7B1318;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #9B2C2C;
+  --color-light-on-primary-container: #FFB7B2;
+
+  --color-light-secondary: #36693C;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #B4EEB5;
+  --color-light-on-secondary-container: #3A6E40;
+
+  --color-light-tertiary: #004548;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #005E62;
+  --color-light-on-tertiary-container: #8DD5D9;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #FDF9F1;
+  --color-light-on-background: #1C1C17;
+  --color-light-surface: #FDF9F1;
+  --color-light-surface-dim: #DDDAD2;
+  --color-light-surface-bright: #FDF9F1;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F7F3EB;
+  --color-light-surface-container: #F1EDE6;
+  --color-light-surface-container-high: #ECE8E0;
+  --color-light-surface-container-highest: #E6E2DA;
+  --color-light-on-surface: #1C1C17;
+  --color-light-surface-variant: #FCDBD8;
+  --color-light-on-surface-variant: #574140;
+  --color-light-outline: #8B716F;
+  --color-light-outline-variant: #DFBFBD;
+
+  --font-display: "Syne", sans-serif;
+  --font-headline: "Syne", sans-serif;
+  --font-title: "Bricolage Grotesque", sans-serif;
+  --font-body: "Bricolage Grotesque", sans-serif;
+  --font-label: "Bricolage Grotesque", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+canvas {
+  display: block;
+  touch-action: manipulation;
+}

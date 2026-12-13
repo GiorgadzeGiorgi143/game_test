@@ -1,0 +1,6 @@
+{
+  "name": "Skyward Perch",
+  "description": "An interactive 3D storybook ascent game where you launch from an ancient oak branch, ride sage thermal updrafts, collect golden berries, and soar through sky layers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

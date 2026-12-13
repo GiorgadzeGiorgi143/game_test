@@ -1,0 +1,1444 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skyward Perch</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="501a053b61153612===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sun-gold': '#E09F3E',
+        'bark-ink': '#3D2B1F',
+        'sky-wash': '#EAF3F5',
+        'light-primary': '#7B1318',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9B2C2C',
+        'light-on-primary-container': '#FFB7B2',
+        'light-secondary': '#36693C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B4EEB5',
+        'light-on-secondary-container': '#3A6E40',
+        'light-tertiary': '#004548',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005E62',
+        'light-on-tertiary-container': '#8DD5D9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F1',
+        'light-on-background': '#1C1C17',
+        'light-surface': '#FDF9F1',
+        'light-surface-dim': '#DDDAD2',
+        'light-surface-bright': '#FDF9F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EB',
+        'light-surface-container': '#F1EDE6',
+        'light-surface-container-high': '#ECE8E0',
+        'light-surface-container-highest': '#E6E2DA',
+        'light-on-surface': '#1C1C17',
+        'light-surface-variant': '#FCDBD8',
+        'light-on-surface-variant': '#574140',
+        'light-outline': '#8B716F',
+        'light-outline-variant': '#DFBFBD',
+        'light-inverse-surface': '#31302B',
+        'light-inverse-on-surface': '#F4F0E8',
+        'light-inverse-primary': '#FFB3AE',
+        'dark-primary': '#FFB3AE',
+        'dark-on-primary': '#67020C',
+        'dark-primary-container': '#9B2C2C',
+        'dark-on-primary-container': '#FFB7B2',
+        'dark-secondary': '#9CD49D',
+        'dark-on-secondary': '#003912',
+        'dark-secondary-container': '#1F5329',
+        'dark-on-secondary-container': '#8EC690',
+        'dark-tertiary': '#8BD2D7',
+        'dark-on-tertiary': '#003739',
+        'dark-tertiary-container': '#005E62',
+        'dark-on-tertiary-container': '#8DD5D9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14130F',
+        'dark-on-background': '#E6E2DA',
+        'dark-surface': '#14130F',
+        'dark-surface-dim': '#14130F',
+        'dark-surface-bright': '#3A3934',
+        'dark-surface-container-lowest': '#0F0E0A',
+        'dark-surface-container-low': '#1C1C17',
+        'dark-surface-container': '#20201B',
+        'dark-surface-container-high': '#2B2A25',
+        'dark-surface-container-highest': '#363530',
+        'dark-on-surface': '#E6E2DA',
+        'dark-surface-variant': '#574140',
+        'dark-on-surface-variant': '#DFBFBD',
+        'dark-outline': '#A68A88',
+        'dark-outline-variant': '#574140',
+        'dark-inverse-surface': '#E6E2DA',
+        'dark-inverse-on-surface': '#31302B',
+        'dark-inverse-primary': '#A83635',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Bricolage Grotesque"', 'sans-serif'],
+        'body': ['"Bricolage Grotesque"', 'sans-serif'],
+        'label': ['"Bricolage Grotesque"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-lg': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@600;700&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    #game-canvas {
+      display: block;
+      touch-action: manipulation;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <main id="stage" class="relative min-h-screen w-full overflow-hidden bg-light-surface">
+    <!-- Full-bleed interactive sky & tree world -->
+    <canvas id="game-canvas" class="absolute inset-0 w-full h-full cursor-pointer" aria-label="Skyward Perch interactive game canvas"></canvas>
+
+    <!-- Floating Top HUD -->
+    <header class="relative z-20 flex items-start justify-between p-page-margin pointer-events-none">
+      <!-- Top-Left: Altitude, Score & Multiplier Pill -->
+      <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="pointer-events-auto bg-light-surface-container-lowest text-light-on-surface border-2 border-bark-ink rounded-md px-gutter-lg py-gutter-sm shadow-[0_3px_0_0_#3D2B1F] flex items-center gap-gutter-lg">
+        <div class="flex flex-col">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">ALTITUDE</span>
+          <span id="hud-altitude" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-tertiary tabular-nums">0 m</span>
+        </div>
+
+        <div class="w-0.5 h-10 bg-light-outline-variant"></div>
+
+        <div class="flex flex-col">
+          <div class="flex items-center gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">SCORE</span>
+            <!-- COMPONENT: badge-numeric -->
+            <span id="hud-multiplier" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-bark-ink">
+              <span id="hud-multiplier-text" data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">1x</span>
+            </span>
+          </div>
+          <span id="hud-score" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-primary tabular-nums">0 pts</span>
+        </div>
+
+        <div class="w-0.5 h-10 bg-light-outline-variant"></div>
+
+        <div class="flex flex-col">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">BEST</span>
+          <span id="hud-best" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">0 m</span>
+        </div>
+      </div>
+
+      <!-- Top-Right: Sky Layer Pill + Audio & Restart Controls -->
+      <div class="pointer-events-auto flex items-center gap-gutter-sm">
+        <div class="bg-light-surface-container-lowest text-light-on-surface border-2 border-bark-ink rounded-full px-gutter-md py-gutter-sm shadow-[0_3px_0_0_#3D2B1F] flex items-center gap-gutter-sm">
+          <!-- COMPONENT: badge-dot -->
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Current sky layer" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary border border-bark-ink"></span>
+          <span id="hud-layer" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Canopy Perch</span>
+        </div>
+
+        <!-- COMPONENT: button-icon (Sound) -->
+        <button id="btn-sound" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle sound effects" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-bark-ink shadow-[0_3px_0_0_#3D2B1F] hover:bg-light-surface-container active:translate-y-[2px] active:shadow-[0_1px_0_0_#3D2B1F] transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary">
+          <span id="sound-icon" class="material-symbols-outlined text-[20px]">volume_up</span>
+        </button>
+
+        <!-- COMPONENT: button-icon (Restart) -->
+        <button id="btn-restart" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Return to tree branch" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-bark-ink shadow-[0_3px_0_0_#3D2B1F] hover:bg-light-surface-container active:translate-y-[2px] active:shadow-[0_1px_0_0_#3D2B1F] transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary">
+          <span class="material-symbols-outlined text-[20px]">refresh</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Start Overlay: Positioned on the right so the perched bird & tree on the left remain completely visible -->
+    <section id="start-overlay" aria-label="Start game" class="relative z-20 flex items-center justify-end px-gutter-xl pt-section pointer-events-none">
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="pointer-events-auto bg-light-surface-container-lowest text-light-on-surface border-2 border-bark-ink rounded-lg p-gutter-xl shadow-[0_4px_0_0_#3D2B1F] max-w-md w-full flex flex-col gap-gutter-md mr-gutter-xl">
+        <header class="flex flex-col gap-gutter-xs">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface text-balance">Skyward Perch</h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">Launch from the oak branch and flap higher into the clouds. Every sky layer multiplies your points.</p>
+        </header>
+
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md grid grid-cols-2 gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true" data-original-icon="keyboard_space">circle</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Space / Click to flap</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">swap_horiz</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">A / D or Arrows to steer</span>
+          </div>
+        </div>
+
+        <footer class="flex items-center gap-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <button id="btn-start" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary border-2 border-bark-ink shadow-[0_3px_0_0_#3D2B1F] hover:bg-light-primary-container active:translate-y-[2px] active:shadow-[0_1px_0_0_#3D2B1F] transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">flutter_dash</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Take Flight</span>
+          </button>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">or press Space</span>
+        </footer>
+      </article>
+    </section>
+
+    <!-- Game Over Overlay -->
+    <section id="gameover-overlay" aria-label="Flight summary" hidden class="fixed inset-0 z-30 flex items-center justify-center p-gutter-lg bg-light-surface/40">
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest text-light-on-surface border-2 border-bark-ink rounded-lg p-gutter-xl shadow-[0_4px_0_0_#3D2B1F] max-w-md w-full flex flex-col gap-gutter-md">
+        <header class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Flight Complete</h2>
+          <p id="gameover-subtitle" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">You soared above the canopy into fresh cloud layers.</p>
+        </header>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">PEAK ALTITUDE</span>
+            <span id="final-altitude" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-tertiary tabular-nums">0 m</span>
+          </div>
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">TOTAL SCORE</span>
+            <span id="final-score" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-primary tabular-nums">0 pts</span>
+          </div>
+        </div>
+
+        <footer class="flex items-center justify-between gap-gutter-md">
+          <!-- COMPONENT: button-with-icon -->
+          <button id="btn-retry" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary border-2 border-bark-ink shadow-[0_3px_0_0_#3D2B1F] hover:opacity-95 active:translate-y-[2px] active:shadow-[0_1px_0_0_#3D2B1F] transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">flutter_dash</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Fly Again</span>
+          </button>
+          <span id="final-best-note" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Best: 0 m</span>
+        </footer>
+      </article>
+    </section>
+
+    <!-- Subtle Bottom Flight Hint during active play -->
+    <div id="flight-hint" hidden class="fixed bottom-6 left-1/2 -translate-x-1/2 z-20 pointer-events-none">
+      <div class="bg-light-surface-container-lowest/90 border border-bark-ink rounded-full px-gutter-md py-gutter-xs shadow-[0_2px_0_0_#3D2B1F]">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Catch sage updrafts &amp; golden berries • Dodge dark storm clouds</span>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const canvas = document.getElementById('game-canvas');
+      const ctx = canvas.getContext('2d');
+      const stage = document.getElementById('stage');
+
+      const hudAltitude = document.getElementById('hud-altitude');
+      const hudScore = document.getElementById('hud-score');
+      const hudBest = document.getElementById('hud-best');
+      const hudMultiplierText = document.getElementById('hud-multiplier-text');
+      const hudLayer = document.getElementById('hud-layer');
+
+      const startOverlay = document.getElementById('start-overlay');
+      const gameoverOverlay = document.getElementById('gameover-overlay');
+      const flightHint = document.getElementById('flight-hint');
+
+      const finalAltitude = document.getElementById('final-altitude');
+      const finalScore = document.getElementById('final-score');
+      const finalBestNote = document.getElementById('final-best-note');
+      const gameoverSubtitle = document.getElementById('gameover-subtitle');
+
+      const btnStart = document.getElementById('btn-start');
+      const btnRetry = document.getElementById('btn-retry');
+      const btnRestart = document.getElementById('btn-restart');
+      const btnSound = document.getElementById('btn-sound');
+      const soundIcon = document.getElementById('sound-icon');
+
+      // Palette tokens matching DESIGN.md
+      const PALETTE = {
+        skyBottom: '#FDF9F1',
+        skyMid: '#EAF3F5',
+        skyHigh: '#CFE5EC',
+        skyUpper: '#9AC5D4',
+        ink: '#3D2B1F',
+        bark: '#6E4B32',
+        barkDark: '#523622',
+        leaf: '#36693C',
+        leafLight: '#5A8F5E',
+        birdBody: '#7B1318',
+        birdWing: '#9B2C2C',
+        birdBelly: '#FFB7B2',
+        beak: '#E09F3E',
+        cloudFill: '#FFFFFF',
+        cloudShade: '#E6E2DA',
+        stormFill: '#484741',
+        stormShade: '#31302B',
+        gold: '#E09F3E',
+        updraft: '#5A8F5E'
+      };
+
+      // Audio synthesizer (gentle Web Audio API)
+      let audioCtx = null;
+      let soundEnabled = true;
+
+      function ensureAudio() {
+        if (!soundEnabled) return null;
+        if (!audioCtx) {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (Ctx) audioCtx = new Ctx();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(function () {});
+        }
+        return audioCtx;
+      }
+
+      function playTone(freqStart, freqEnd, duration, type, volume) {
+        const ac = ensureAudio();
+        if (!ac) return;
+        try {
+          const osc = ac.createOscillator();
+          const gain = ac.createGain();
+          osc.type = type || 'sine';
+          osc.frequency.setValueAtTime(freqStart, ac.currentTime);
+          osc.frequency.exponentialRampToValueAtTime(Math.max(40, freqEnd), ac.currentTime + duration);
+          gain.gain.setValueAtTime(volume || 0.08, ac.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, ac.currentTime + duration);
+          osc.connect(gain);
+          gain.connect(ac.destination);
+          osc.start();
+          osc.stop(ac.currentTime + duration);
+        } catch (e) {}
+      }
+
+      function playFlapSound() {
+        playTone(260, 420, 0.09, 'triangle', 0.07);
+      }
+
+      function playBerrySound() {
+        playTone(587, 880, 0.14, 'sine', 0.09);
+      }
+
+      function playUpdraftSound() {
+        playTone(330, 660, 0.22, 'sine', 0.07);
+      }
+
+      function playHitSound() {
+        playTone(180, 70, 0.25, 'sawtooth', 0.08);
+      }
+
+      // Safe storage
+      let bestAltitude = 0;
+      try {
+        const saved = localStorage.getItem('skyward_perch_best_alt');
+        if (saved) bestAltitude = parseInt(saved, 10) || 0;
+      } catch (e) {}
+      hudBest.textContent = bestAltitude + ' m';
+
+      function saveBest(alt) {
+        if (alt > bestAltitude) {
+          bestAltitude = alt;
+          hudBest.textContent = bestAltitude + ' m';
+          try {
+            localStorage.setItem('skyward_perch_best_alt', String(bestAltitude));
+          } catch (e) {}
+          return true;
+        }
+        return false;
+      }
+
+      // Canvas sizing
+      let W = 1280;
+      let H = 1024;
+      let dpr = 1;
+
+      function resizeCanvas() {
+        const rect = stage.getBoundingClientRect();
+        W = Math.max(320, rect.width || window.innerWidth);
+        H = Math.max(480, rect.height || window.innerHeight);
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.floor(W * dpr);
+        canvas.height = Math.floor(H * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      // Game State
+      // 'perched' | 'flying' | 'gameover'
+      let state = 'perched';
+      let cameraY = 0; // World Y of top of screen; decreases (goes negative) as bird flies UP
+      let worldTime = 0;
+
+      // Tree geometry (anchored at world y = 0 ground level)
+      function getTreeAnchor() {
+        const trunkX = Math.max(150, W * 0.2);
+        const groundY = H - 36;
+        const branchY = groundY - Math.min(340, H * 0.36);
+        const branchTipX = trunkX + 125;
+        return {
+          trunkX: trunkX,
+          groundY: groundY,
+          branchY: branchY,
+          perchX: branchTipX - 30,
+          perchY: branchY - 22
+        };
+      }
+
+      const bird = {
+        x: 0,
+        y: 0,
+        vx: 0,
+        vy: 0,
+        wingPhase: 0,
+        flapTimer: 0,
+        tilt: 0,
+        blinkTimer: 0
+      };
+
+      let maxAltitudePx = 0;
+      let bonusPoints = 0;
+      let totalScore = 0;
+      let currentAltMeters = 0;
+      let currentMultiplier = 1;
+
+      // World entities
+      let clouds = [];
+      let berries = [];
+      let updrafts = [];
+      let storms = [];
+      let particles = [];
+      let popups = [];
+      let highestSpawnY = 0;
+
+      const keys = { left: false, right: false };
+
+      function getMultiplier(meters) {
+        if (meters >= 450) return 5;
+        if (meters >= 250) return 3;
+        if (meters >= 100) return 2;
+        return 1;
+      }
+
+      function getLayerName(meters) {
+        if (meters >= 450) return 'Stratosphere';
+        if (meters >= 250) return 'High Cirrus';
+        if (meters >= 100) return 'Cumulus Drift';
+        if (meters > 5) return 'Open Sky';
+        return 'Canopy Perch';
+      }
+
+      function resetGame() {
+        const tree = getTreeAnchor();
+        state = 'perched';
+        cameraY = 0;
+        bird.x = tree.perchX;
+        bird.y = tree.perchY;
+        bird.vx = 0;
+        bird.vy = 0;
+        bird.wingPhase = 0;
+        bird.flapTimer = 0;
+        bird.tilt = 0;
+
+        maxAltitudePx = 0;
+        bonusPoints = 0;
+        totalScore = 0;
+        currentAltMeters = 0;
+        currentMultiplier = 1;
+
+        clouds = [];
+        berries = [];
+        updrafts = [];
+        storms = [];
+        particles = [];
+        popups = [];
+
+        // Initial decorative clouds matching the sketch
+        clouds.push({ x: W * 0.28, y: 120, scale: 1.05, speed: 12 });
+        clouds.push({ x: W * 0.68, y: 170, scale: 0.9, speed: -9 });
+        clouds.push({ x: W * 0.5, y: -120, scale: 1.15, speed: 14 });
+        clouds.push({ x: W * 0.82, y: -280, scale: 0.95, speed: -11 });
+
+        highestSpawnY = -140;
+        spawnSkyBand(highestSpawnY, -900);
+
+        hudAltitude.textContent = '0 m';
+        hudScore.textContent = '0 pts';
+        hudMultiplierText.textContent = '1x';
+        hudLayer.textContent = 'Canopy Perch';
+
+        startOverlay.hidden = false;
+        gameoverOverlay.hidden = true;
+        flightHint.hidden = true;
+      }
+
+      function spawnSkyBand(fromY, toY) {
+        for (let y = fromY; y > toY; y -= 130) {
+          // Decorative cloud
+          clouds.push({
+            x: Math.random() * W,
+            y: y - Math.random() * 60,
+            scale: 0.75 + Math.random() * 0.65,
+            speed: (Math.random() > 0.5 ? 1 : -1) * (8 + Math.random() * 14)
+          });
+
+          // Golden berry collectible
+          if (Math.random() < 0.72) {
+            berries.push({
+              x: 90 + Math.random() * (W - 180),
+              y: y - 40,
+              radius: 13,
+              bobOffset: Math.random() * Math.PI * 2,
+              collected: false
+            });
+          }
+
+          // Sage wind updraft
+          if (Math.random() < 0.42) {
+            updrafts.push({
+              x: 110 + Math.random() * (W - 220),
+              y: y - 20,
+              w: 64,
+              h: 110,
+              phase: Math.random() * Math.PI * 2
+            });
+          }
+
+          // Storm cloud hazard (starts appearing above initial takeoff zone)
+          if (y < -260 && Math.random() < 0.48) {
+            storms.push({
+              x: 100 + Math.random() * (W - 200),
+              y: y - 70,
+              w: 110,
+              h: 54,
+              vx: (Math.random() > 0.5 ? 1 : -1) * (35 + Math.random() * 45)
+            });
+          }
+        }
+        highestSpawnY = toY;
+      }
+
+      function addFeatherBurst(x, y, count, color) {
+        for (let i = 0; i < count; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = 40 + Math.random() * 110;
+          particles.push({
+            x: x,
+            y: y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed + 30,
+            life: 0.45 + Math.random() * 0.3,
+            maxLife: 0.75,
+            size: 3 + Math.random() * 4,
+            color: color
+          });
+        }
+      }
+
+      function addPopup(x, y, text, color) {
+        popups.push({
+          x: x,
+          y: y,
+          text: text,
+          color: color,
+          life: 0.9,
+          maxLife: 0.9
+        });
+      }
+
+      function flap() {
+        if (state === 'gameover') return;
+        if (state === 'perched') {
+          state = 'flying';
+          startOverlay.hidden = true;
+          flightHint.hidden = false;
+          bird.vx = 110;
+          bird.vy = -470;
+          addFeatherBurst(bird.x, bird.y + 10, 8, PALETTE.birdWing);
+          playFlapSound();
+          return;
+        }
+        bird.vy = -430;
+        bird.flapTimer = 0.22;
+        addFeatherBurst(bird.x - 6, bird.y + 8, 4, PALETTE.birdBelly);
+        playFlapSound();
+      }
+
+      function triggerGameOver(reason) {
+        if (state === 'gameover') return;
+        state = 'gameover';
+        flightHint.hidden = true;
+        playHitSound();
+
+        const isNewBest = saveBest(currentAltMeters);
+        finalAltitude.textContent = currentAltMeters + ' m';
+        finalScore.textContent = totalScore.toLocaleString() + ' pts';
+        finalBestNote.textContent = isNewBest ? 'New Record!' : 'Best: ' + bestAltitude + ' m';
+        gameoverSubtitle.textContent = reason || 'You soared above the canopy into fresh cloud layers.';
+        gameoverOverlay.hidden = false;
+      }
+
+      // Drawing Helpers
+      function drawSky() {
+        const progress = Math.min(1, currentAltMeters / 500);
+        const grad = ctx.createLinearGradient(0, 0, 0, H);
+        if (progress < 0.35) {
+          grad.addColorStop(0, '#CFE5EC');
+          grad.addColorStop(0.55, '#EAF3F5');
+          grad.addColorStop(1, '#FDF9F1');
+        } else if (progress < 0.75) {
+          grad.addColorStop(0, '#88BACD');
+          grad.addColorStop(0.5, '#C6E2EC');
+          grad.addColorStop(1, '#F3E9D8');
+        } else {
+          grad.addColorStop(0, '#366078');
+          grad.addColorStop(0.55, '#7BAEC2');
+          grad.addColorStop(1, '#E6D8C3');
+        }
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, W, H);
+
+        // Warm Sun Disc & Halo in upper-right sky (subtle parallax)
+        const sunX = W * 0.82;
+        const sunY = H * 0.18 - cameraY * 0.04;
+        const sunGlow = ctx.createRadialGradient(sunX, sunY, 18, sunX, sunY, 210);
+        sunGlow.addColorStop(0, 'rgba(255, 244, 214, 0.95)');
+        sunGlow.addColorStop(0.35, 'rgba(246, 215, 148, 0.42)');
+        sunGlow.addColorStop(1, 'rgba(246, 215, 148, 0)');
+        ctx.fillStyle = sunGlow;
+        ctx.beginPath();
+        ctx.arc(sunX, sunY, 210, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = '#FFF6DC';
+        ctx.beginPath();
+        ctx.arc(sunX, sunY, 44, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Diagonal Volumetric Sunbeams
+        ctx.save();
+        ctx.globalAlpha = 0.14;
+        ctx.fillStyle = '#FFF7DF';
+        for (let i = 0; i < 3; i++) {
+          const beamShift = Math.sin(worldTime * 0.35 + i) * 18;
+          ctx.beginPath();
+          ctx.moveTo(sunX - 30 + i * 28, sunY);
+          ctx.lineTo(sunX + 20 + i * 28, sunY);
+          ctx.lineTo(sunX - 320 - i * 160 + beamShift, H);
+          ctx.lineTo(sunX - 440 - i * 160 + beamShift, H);
+          ctx.closePath();
+          ctx.fill();
+        }
+        ctx.restore();
+
+        // Ambient Drifting Sun-Motes
+        ctx.save();
+        ctx.fillStyle = '#FFF7DF';
+        for (let m = 0; m < 18; m++) {
+          const mx = ((m * 173 + worldTime * (8 + (m % 5) * 3)) % (W + 40)) - 20;
+          const my = ((m * 137 - cameraY * 0.35 + Math.sin(worldTime + m) * 14) % (H + 40) + (H + 40)) % (H + 40) - 20;
+          ctx.globalAlpha = 0.28 + 0.22 * Math.sin(worldTime * 2 + m);
+          ctx.beginPath();
+          ctx.arc(mx, my, 1.5 + (m % 3), 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+
+        // Distant Parallax Mountains & Rolling Meadow Hills
+        const farBaseY = H - 36 - cameraY * 0.35;
+        if (farBaseY < H + 320) {
+          ctx.fillStyle = '#C9DDD9';
+          ctx.beginPath();
+          ctx.moveTo(0, farBaseY + 180);
+          ctx.lineTo(0, farBaseY - 70);
+          ctx.quadraticCurveTo(W * 0.16, farBaseY - 190, W * 0.35, farBaseY - 95);
+          ctx.quadraticCurveTo(W * 0.54, farBaseY - 220, W * 0.74, farBaseY - 85);
+          ctx.quadraticCurveTo(W * 0.89, farBaseY - 165, W, farBaseY - 110);
+          ctx.lineTo(W, farBaseY + 180);
+          ctx.closePath();
+          ctx.fill();
+        }
+
+        const midBaseY = H - 36 - cameraY * 0.65;
+        if (midBaseY < H + 260) {
+          ctx.fillStyle = '#A8C7B2';
+          ctx.beginPath();
+          ctx.moveTo(0, midBaseY + 140);
+          ctx.lineTo(0, midBaseY - 30);
+          ctx.quadraticCurveTo(W * 0.22, midBaseY - 110, W * 0.48, midBaseY - 40);
+          ctx.quadraticCurveTo(W * 0.72, midBaseY - 125, W, midBaseY - 35);
+          ctx.lineTo(W, midBaseY + 140);
+          ctx.closePath();
+          ctx.fill();
+        }
+
+        // Foreground Meadow Floor
+        const hillY = H - 36 - cameraY;
+        if (hillY < H + 200) {
+          const grassGrad = ctx.createLinearGradient(0, hillY, 0, hillY + 70);
+          grassGrad.addColorStop(0, '#6CA06D');
+          grassGrad.addColorStop(1, '#36693C');
+          ctx.fillStyle = grassGrad;
+          ctx.fillRect(0, hillY, W, 80);
+
+          // Grass blades & wildflowers along the ridge
+          ctx.strokeStyle = PALETTE.ink;
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(0, hillY);
+          ctx.lineTo(W, hillY);
+          ctx.stroke();
+
+          for (let gx = 18; gx < W; gx += 34) {
+            ctx.strokeStyle = '#36693C';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(gx, hillY + 2);
+            ctx.quadraticCurveTo(gx - 4, hillY - 9, gx - 7, hillY - 12);
+            ctx.moveTo(gx + 6, hillY + 2);
+            ctx.quadraticCurveTo(gx + 9, hillY - 7, gx + 12, hillY - 10);
+            ctx.stroke();
+
+            if (gx % 102 === 18) {
+              ctx.fillStyle = '#FFFDF7';
+              ctx.beginPath();
+              ctx.arc(gx + 16, hillY - 5, 3.5, 0, Math.PI * 2);
+              ctx.fill();
+              ctx.fillStyle = PALETTE.gold;
+              ctx.beginPath();
+              ctx.arc(gx + 16, hillY - 5, 1.5, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          }
+        }
+      }
+
+      function drawAltitudeMilestones() {
+        const tree = getTreeAnchor();
+        const milestones = [
+          { m: 100, label: '100 m • 2x Multiplier' },
+          { m: 250, label: '250 m • 3x Multiplier' },
+          { m: 450, label: '450 m • 5x Multiplier' }
+        ];
+        ctx.save();
+        for (let i = 0; i < milestones.length; i++) {
+          const ms = milestones[i];
+          const worldY = tree.perchY - ms.m * 10;
+          const sy = worldY - cameraY;
+          if (sy > -40 && sy < H + 40) {
+            ctx.strokeStyle = 'rgba(0, 69, 72, 0.25)';
+            ctx.lineWidth = 1.5;
+            ctx.setLineDash([8, 8]);
+            ctx.beginPath();
+            ctx.moveTo(0, sy);
+            ctx.lineTo(W, sy);
+            ctx.stroke();
+            ctx.setLineDash([]);
+
+            ctx.font = '600 12px "Spline Sans Mono", monospace';
+            ctx.fillStyle = '#004548';
+            ctx.textAlign = 'right';
+            ctx.fillText(ms.label, W - 28, sy - 8);
+          }
+        }
+        ctx.restore();
+      }
+
+      function drawTree() {
+        const tree = getTreeAnchor();
+        const sy = -cameraY;
+        const groundScreenY = tree.groundY + sy;
+        if (groundScreenY < -100 && tree.branchY + sy > H + 300) return;
+
+        ctx.save();
+        ctx.translate(0, sy);
+
+        // Ground shadow under trunk
+        ctx.fillStyle = 'rgba(28, 28, 23, 0.16)';
+        ctx.beginPath();
+        ctx.ellipse(tree.trunkX + 4, tree.groundY + 4, 62, 10, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Trunk with warm sunlit gradient & root flare
+        const trunkGrad = ctx.createLinearGradient(tree.trunkX - 40, 0, tree.trunkX + 45, 0);
+        trunkGrad.addColorStop(0, '#523622');
+        trunkGrad.addColorStop(0.45, '#7A5438');
+        trunkGrad.addColorStop(1, '#946847');
+
+        ctx.fillStyle = trunkGrad;
+        ctx.strokeStyle = PALETTE.ink;
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(tree.trunkX - 52, tree.groundY + 2);
+        ctx.quadraticCurveTo(tree.trunkX - 30, tree.groundY - 45, tree.trunkX - 24, tree.branchY + 60);
+        ctx.quadraticCurveTo(tree.trunkX - 21, tree.branchY - 10, tree.trunkX - 18, tree.branchY - 95);
+        ctx.lineTo(tree.trunkX + 20, tree.branchY - 95);
+        ctx.quadraticCurveTo(tree.trunkX + 22, tree.branchY + 55, tree.trunkX + 34, tree.groundY - 40);
+        ctx.quadraticCurveTo(tree.trunkX + 44, tree.groundY - 8, tree.trunkX + 54, tree.groundY + 2);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+
+        // Bark ridges & cozy tree hollow
+        ctx.strokeStyle = PALETTE.barkDark;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(tree.trunkX - 12, tree.groundY - 22);
+        ctx.quadraticCurveTo(tree.trunkX - 10, tree.branchY + 90, tree.trunkX - 8, tree.branchY + 35);
+        ctx.moveTo(tree.trunkX + 12, tree.groundY - 38);
+        ctx.quadraticCurveTo(tree.trunkX + 9, tree.branchY + 110, tree.trunkX + 11, tree.branchY + 55);
+        ctx.stroke();
+
+        ctx.fillStyle = '#3D2B1F';
+        ctx.beginPath();
+        ctx.ellipse(tree.trunkX + 2, tree.branchY + 95, 7, 11, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Perch branch extending right with secondary twig & leaves
+        const branchGrad = ctx.createLinearGradient(tree.trunkX + 12, tree.branchY - 10, tree.trunkX + 12, tree.branchY + 32);
+        branchGrad.addColorStop(0, '#946847');
+        branchGrad.addColorStop(1, '#5A3B25');
+        ctx.fillStyle = branchGrad;
+        ctx.strokeStyle = PALETTE.ink;
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(tree.trunkX + 12, tree.branchY + 14);
+        ctx.quadraticCurveTo(tree.trunkX + 65, tree.branchY + 4, tree.trunkX + 128, tree.branchY - 4);
+        ctx.quadraticCurveTo(tree.trunkX + 135, tree.branchY - 4, tree.trunkX + 131, tree.branchY + 6);
+        ctx.quadraticCurveTo(tree.trunkX + 68, tree.branchY + 18, tree.trunkX + 14, tree.branchY + 32);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+
+        // Tiny leaves at tip of perch branch
+        ctx.fillStyle = PALETTE.leafLight;
+        ctx.beginPath();
+        ctx.ellipse(tree.trunkX + 135, tree.branchY - 10, 9, 4.5, -0.5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+
+        // Back shadow foliage layer
+        const backPuffs = [
+          { x: tree.trunkX - 50, y: tree.branchY - 75, r: 52, c: '#274E2C' },
+          { x: tree.trunkX + 44, y: tree.branchY - 82, r: 48, c: '#274E2C' }
+        ];
+        for (let i = 0; i < backPuffs.length; i++) {
+          const p = backPuffs[i];
+          ctx.fillStyle = p.c;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.strokeStyle = PALETTE.ink;
+          ctx.lineWidth = 2.5;
+          ctx.stroke();
+        }
+
+        // Main sunlit leafy canopy puffs
+        const puffs = [
+          { x: tree.trunkX - 38, y: tree.branchY - 92, r: 58, c1: '#4E8353', c2: '#2D5933' },
+          { x: tree.trunkX + 34, y: tree.branchY - 100, r: 54, c1: '#5A8F5E', c2: '#36693C' },
+          { x: tree.trunkX - 58, y: tree.branchY - 134, r: 46, c1: '#6CA06D', c2: '#3E7344' },
+          { x: tree.trunkX + 46, y: tree.branchY - 134, r: 44, c1: '#6CA06D', c2: '#36693C' },
+          { x: tree.trunkX - 4, y: tree.branchY - 142, r: 68, c1: '#78AD77', c2: '#3E7344' }
+        ];
+        for (let i = 0; i < puffs.length; i++) {
+          const p = puffs[i];
+          const fGrad = ctx.createRadialGradient(p.x + p.r * 0.25, p.y - p.r * 0.3, p.r * 0.1, p.x, p.y, p.r);
+          fGrad.addColorStop(0, p.c1);
+          fGrad.addColorStop(1, p.c2);
+          ctx.fillStyle = fGrad;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.strokeStyle = PALETTE.ink;
+          ctx.lineWidth = 2.5;
+          ctx.stroke();
+        }
+
+        // Soft sunlit leaf highlights inside crown
+        ctx.fillStyle = 'rgba(180, 238, 181, 0.32)';
+        ctx.beginPath();
+        ctx.arc(tree.trunkX + 10, tree.branchY - 165, 24, 0, Math.PI * 2);
+        ctx.arc(tree.trunkX - 42, tree.branchY - 148, 16, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.restore();
+      }
+
+      function drawCloud(x, y, scale, isStorm) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.scale(scale, scale);
+
+        if (isStorm) {
+          // Animated rain streaks under storm cloud
+          ctx.strokeStyle = 'rgba(54, 96, 120, 0.45)';
+          ctx.lineWidth = 1.8;
+          ctx.lineCap = 'round';
+          for (let r = -28; r <= 28; r += 14) {
+            const ry = ((worldTime * 140 + Math.abs(r) * 7) % 28);
+            ctx.beginPath();
+            ctx.moveTo(r, 18 + ry);
+            ctx.lineTo(r - 4, 28 + ry);
+            ctx.stroke();
+          }
+        }
+
+        const cGrad = ctx.createLinearGradient(0, -34, 0, 18);
+        if (isStorm) {
+          cGrad.addColorStop(0, '#5B5952');
+          cGrad.addColorStop(1, '#31302B');
+        } else {
+          cGrad.addColorStop(0, '#FFFFFF');
+          cGrad.addColorStop(0.7, '#F9F6EE');
+          cGrad.addColorStop(1, '#E2DDD2');
+        }
+
+        ctx.fillStyle = cGrad;
+        ctx.strokeStyle = PALETTE.ink;
+        ctx.lineWidth = 2.2;
+
+        ctx.beginPath();
+        ctx.moveTo(-44, 16);
+        ctx.arc(-28, 2, 20, Math.PI * 0.7, Math.PI * 1.8);
+        ctx.arc(0, -10, 26, Math.PI * 1.05, Math.PI * 1.95);
+        ctx.arc(28, 2, 19, Math.PI * 1.25, Math.PI * 0.35);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+
+        // Top sunlit rim highlight on fluffy clouds
+        if (!isStorm) {
+          ctx.strokeStyle = 'rgba(255, 255, 255, 0.9)';
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          ctx.arc(0, -10, 22, Math.PI * 1.2, Math.PI * 1.85);
+          ctx.stroke();
+        } else {
+          // Glowing golden lightning bolt
+          ctx.fillStyle = PALETTE.gold;
+          ctx.strokeStyle = PALETTE.ink;
+          ctx.lineWidth = 1.4;
+          ctx.beginPath();
+          ctx.moveTo(-3, 15);
+          ctx.lineTo(7, 15);
+          ctx.lineTo(1, 26);
+          ctx.lineTo(9, 26);
+          ctx.lineTo(-6, 42);
+          ctx.lineTo(-1, 28);
+          ctx.lineTo(-8, 28);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+        }
+
+        ctx.restore();
+      }
+
+      function drawUpdraft(u) {
+        const sy = u.y - cameraY;
+        if (sy < -150 || sy > H + 150) return;
+        ctx.save();
+        ctx.translate(u.x, sy);
+
+        // Soft vertical wind column glow
+        const colGrad = ctx.createLinearGradient(0, u.h / 2, 0, -u.h / 2);
+        colGrad.addColorStop(0, 'rgba(90, 143, 94, 0)');
+        colGrad.addColorStop(0.5, 'rgba(90, 143, 94, 0.14)');
+        colGrad.addColorStop(1, 'rgba(90, 143, 94, 0)');
+        ctx.fillStyle = colGrad;
+        ctx.fillRect(-u.w * 0.45, -u.h / 2, u.w * 0.9, u.h);
+
+        ctx.strokeStyle = PALETTE.updraft;
+        ctx.lineWidth = 2.6;
+        ctx.lineCap = 'round';
+        for (let i = -1; i <= 1; i++) {
+          const offset = (worldTime * 105 + i * 32) % u.h;
+          const yy = u.h / 2 - offset;
+          const alpha = Math.sin((offset / u.h) * Math.PI);
+          ctx.globalAlpha = Math.max(0.18, alpha * 0.85);
+          ctx.beginPath();
+          ctx.moveTo(i * 18, yy + 24);
+          ctx.quadraticCurveTo(i * 18 + Math.sin(worldTime * 5 + i) * 9, yy + 12, i * 18, yy);
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+
+      function drawBerry(b) {
+        if (b.collected) return;
+        const sy = b.y - cameraY + Math.sin(worldTime * 4 + b.bobOffset) * 5;
+        if (sy < -60 || sy > H + 60) return;
+
+        ctx.save();
+        ctx.translate(b.x, sy);
+
+        // Soft golden radial aura
+        const aura = ctx.createRadialGradient(0, 0, 4, 0, 0, b.radius + 12);
+        aura.addColorStop(0, 'rgba(224, 159, 62, 0.45)');
+        aura.addColorStop(1, 'rgba(224, 159, 62, 0)');
+        ctx.fillStyle = aura;
+        ctx.beginPath();
+        ctx.arc(0, 0, b.radius + 12, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Shaded golden berry
+        const bGrad = ctx.createRadialGradient(-4, -4, 2, 0, 0, b.radius);
+        bGrad.addColorStop(0, '#FFE39C');
+        bGrad.addColorStop(0.55, '#E09F3E');
+        bGrad.addColorStop(1, '#B8761A');
+        ctx.fillStyle = bGrad;
+        ctx.strokeStyle = PALETTE.ink;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(0, 0, b.radius, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+
+        // Specular shine
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.75)';
+        ctx.beginPath();
+        ctx.arc(-4, -4, 3, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Leaf cap
+        ctx.fillStyle = PALETTE.leafLight;
+        ctx.beginPath();
+        ctx.ellipse(2, -b.radius, 6.5, 3.5, -0.4, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      function drawBird() {
+        const sy = bird.y - cameraY;
+        ctx.save();
+        ctx.translate(bird.x, sy);
+        ctx.rotate(bird.tilt);
+
+        if (state === 'perched') {
+          ctx.translate(0, Math.sin(worldTime * 3) * 1.5);
+          ctx.strokeStyle = PALETTE.ink;
+          ctx.lineWidth = 2.4;
+          ctx.beginPath();
+          ctx.moveTo(-4, 14);
+          ctx.lineTo(-4, 22);
+          ctx.moveTo(-7, 22);
+          ctx.lineTo(0, 22);
+          ctx.moveTo(5, 14);
+          ctx.lineTo(5, 22);
+          ctx.moveTo(2, 22);
+          ctx.lineTo(9, 22);
+          ctx.stroke();
+        }
+
+        // Layered Tail Feathers
+        ctx.fillStyle = '#67020C';
+        ctx.strokeStyle = PALETTE.ink;
+        ctx.lineWidth = 2.2;
+        ctx.beginPath();
+        ctx.moveTo(-16, 2);
+        ctx.lineTo(-33, -7);
+        ctx.lineTo(-28, 3);
+        ctx.lineTo(-31, 9);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+
+        // Shaded Bird Body
+        const bodyGrad = ctx.createRadialGradient(4, -6, 3, 0, 0, 22);
+        bodyGrad.addColorStop(0, '#B83737');
+        bodyGrad.addColorStop(0.65, '#7B1318');
+        bodyGrad.addColorStop(1, '#580B0F');
+        ctx.fillStyle = bodyGrad;
+        ctx.beginPath();
+        ctx.ellipse(0, 0, 20, 15.5, -0.1, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+
+        // Crown Crest Feather
+        ctx.fillStyle = '#9B2C2C';
+        ctx.beginPath();
+        ctx.moveTo(-2, -14);
+        ctx.quadraticCurveTo(-7, -23, -13, -19);
+        ctx.quadraticCurveTo(-6, -13, -6, -12);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+
+        // Warm Cream-Rose Belly Patch
+        ctx.fillStyle = '#FFDAD7';
+        ctx.beginPath();
+        ctx.ellipse(5, 5, 11.5, 8.5, -0.1, 0, Math.PI);
+        ctx.fill();
+
+        // Expressive Wing (tucked on branch, fanned & shaded in flight)
+        const wingGrad = ctx.createLinearGradient(-12, -16, 8, 8);
+        wingGrad.addColorStop(0, '#C94E4B');
+        wingGrad.addColorStop(1, '#7B1318');
+        ctx.fillStyle = wingGrad;
+        ctx.beginPath();
+        if (state === 'perched') {
+          ctx.ellipse(-3, 2, 12, 7.5, 0.25, 0, Math.PI * 2);
+        } else {
+          const wingY = Math.sin(bird.wingPhase) * 16 - 5;
+          ctx.moveTo(-7, -2);
+          ctx.quadraticCurveTo(-15, wingY - 14, 5, wingY);
+          ctx.quadraticCurveTo(9, 5, -7, 4);
+          ctx.closePath();
+        }
+        ctx.fill();
+        ctx.stroke();
+
+        // Golden Beak
+        ctx.fillStyle = PALETTE.beak;
+        ctx.beginPath();
+        ctx.moveTo(17, -4.5);
+        ctx.lineTo(29, 0);
+        ctx.lineTo(17, 4.5);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+
+        // Glossy Eye with Specular Catchlight
+        ctx.fillStyle = '#FFFFFF';
+        ctx.beginPath();
+        ctx.arc(9.5, -5, 4.5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = PALETTE.ink;
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        ctx.fillStyle = PALETTE.ink;
+        ctx.beginPath();
+        ctx.arc(10.6, -5, 2.2, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = '#FFFFFF';
+        ctx.beginPath();
+        ctx.arc(11.3, -5.8, 0.9, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.restore();
+      }
+
+      // Main Loop
+      let lastTs = 0;
+      function loop(ts) {
+        if (!lastTs) lastTs = ts;
+        const dt = Math.min(0.033, (ts - lastTs) / 1000);
+        lastTs = ts;
+        worldTime += dt;
+
+        // Move clouds gently
+        for (let i = 0; i < clouds.length; i++) {
+          const c = clouds[i];
+          c.x += c.speed * dt;
+          if (c.x > W + 120) c.x = -120;
+          if (c.x < -120) c.x = W + 120;
+        }
+
+        if (state === 'flying') {
+          // Horizontal steering
+          const steerSpeed = 340;
+          if (keys.left && !keys.right) {
+            bird.vx = Math.max(-steerSpeed, bird.vx - 1100 * dt);
+          } else if (keys.right && !keys.left) {
+            bird.vx = Math.min(steerSpeed, bird.vx + 1100 * dt);
+          } else {
+            bird.vx *= Math.pow(0.08, dt);
+          }
+
+          // Gravity
+          bird.vy += 980 * dt;
+          bird.vy = Math.min(bird.vy, 560);
+
+          bird.x += bird.vx * dt;
+          bird.y += bird.vy * dt;
+
+          // Wrap horizontally
+          if (bird.x < -25) bird.x = W + 25;
+          if (bird.x > W + 25) bird.x = -25;
+
+          // Wing animation
+          if (bird.flapTimer > 0) {
+            bird.flapTimer -= dt;
+            bird.wingPhase += 28 * dt;
+          } else {
+            bird.wingPhase += 10 * dt;
+          }
+          bird.tilt = Math.max(-0.45, Math.min(0.55, bird.vy / 700));
+
+          // Camera follows bird upward
+          const targetCamY = bird.y - H * 0.45;
+          if (targetCamY < cameraY) {
+            cameraY += (targetCamY - cameraY) * Math.min(1, dt * 8);
+          }
+
+          // Spawn more sky above
+          if (cameraY - 400 < highestSpawnY) {
+            spawnSkyBand(highestSpawnY, highestSpawnY - 900);
+          }
+
+          // Altitude & score calculation (higher = more points!)
+          const tree = getTreeAnchor();
+          const altPx = Math.max(0, tree.perchY - bird.y);
+          if (altPx > maxAltitudePx) {
+            const deltaMeters = (altPx - maxAltitudePx) / 10;
+            maxAltitudePx = altPx;
+            currentAltMeters = Math.floor(maxAltitudePx / 10);
+            currentMultiplier = getMultiplier(currentAltMeters);
+            totalScore = Math.floor(totalScore + deltaMeters * 10 * currentMultiplier);
+          }
+
+          // Check updrafts
+          for (let i = 0; i < updrafts.length; i++) {
+            const u = updrafts[i];
+            if (Math.abs(bird.x - u.x) < u.w * 0.55 && Math.abs(bird.y - u.y) < u.h * 0.55) {
+              bird.vy = Math.min(bird.vy, -540);
+              if (Math.random() < 0.25) {
+                addPopup(bird.x, bird.y - 26, 'Updraft!', PALETTE.leaf);
+                playUpdraftSound();
+              }
+            }
+          }
+
+          // Check berries
+          for (let i = 0; i < berries.length; i++) {
+            const b = berries[i];
+            if (!b.collected) {
+              const dx = bird.x - b.x;
+              const dy = bird.y - b.y;
+              if (dx * dx + dy * dy < 32 * 32) {
+                b.collected = true;
+                const pts = 50 * currentMultiplier;
+                bonusPoints += pts;
+                totalScore += pts;
+                addFeatherBurst(b.x, b.y, 7, PALETTE.gold);
+                addPopup(b.x, b.y - 18, '+' + pts + ' pts', PALETTE.gold);
+                playBerrySound();
+              }
+            }
+          }
+
+          // Move & check storm clouds
+          for (let i = 0; i < storms.length; i++) {
+            const s = storms[i];
+            s.x += s.vx * dt;
+            if (s.x < 70 || s.x > W - 70) s.vx *= -1;
+            if (Math.abs(bird.x - s.x) < s.w * 0.42 && Math.abs(bird.y - s.y) < s.h * 0.45) {
+              addFeatherBurst(bird.x, bird.y, 12, PALETTE.stormFill);
+              triggerGameOver('Caught in a drifting storm cloud at ' + currentAltMeters + ' m.');
+              break;
+            }
+          }
+
+          // Fall below screen check
+          if (bird.y - cameraY > H + 40) {
+            triggerGameOver('You glided back down from ' + currentAltMeters + ' m.');
+          }
+
+          // Update HUD
+          hudAltitude.textContent = currentAltMeters + ' m';
+          hudScore.textContent = totalScore.toLocaleString() + ' pts';
+          hudMultiplierText.textContent = currentMultiplier + 'x';
+          hudLayer.textContent = getLayerName(currentAltMeters);
+        }
+
+        // Update particles
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i];
+          p.x += p.vx * dt;
+          p.y += p.vy * dt;
+          p.life -= dt;
+          if (p.life <= 0) particles.splice(i, 1);
+        }
+
+        // Update popups
+        for (let i = popups.length - 1; i >= 0; i--) {
+          const pop = popups[i];
+          pop.y -= 42 * dt;
+          pop.life -= dt;
+          if (pop.life <= 0) popups.splice(i, 1);
+        }
+
+        // Render scene
+        drawSky();
+        drawAltitudeMilestones();
+
+        for (let i = 0; i < clouds.length; i++) {
+          const c = clouds[i];
+          const sy = c.y - cameraY;
+          if (sy > -120 && sy < H + 120) {
+            drawCloud(c.x, sy, c.scale, false);
+          }
+        }
+
+        drawTree();
+
+        for (let i = 0; i < updrafts.length; i++) drawUpdraft(updrafts[i]);
+        for (let i = 0; i < berries.length; i++) drawBerry(berries[i]);
+        for (let i = 0; i < storms.length; i++) {
+          const s = storms[i];
+          const sy = s.y - cameraY;
+          if (sy > -120 && sy < H + 120) {
+            drawCloud(s.x, sy, 1.15, true);
+          }
+        }
+
+        drawBird();
+
+        // Render particles
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, p.life / p.maxLife);
+          ctx.fillStyle = p.color;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y - cameraY, p.size, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+
+        // Render score popups
+        for (let i = 0; i < popups.length; i++) {
+          const pop = popups[i];
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, pop.life / pop.maxLife);
+          ctx.font = '700 16px "Spline Sans Mono", monospace';
+          ctx.fillStyle = PALETTE.ink;
+          ctx.textAlign = 'center';
+          ctx.fillText(pop.text, pop.x + 1, pop.y - cameraY + 1);
+          ctx.fillStyle = pop.color;
+          ctx.fillText(pop.text, pop.x, pop.y - cameraY);
+          ctx.restore();
+        }
+
+        requestAnimationFrame(loop);
+      }
+
+      // Event Listeners
+      window.addEventListener('resize', function () {
+        resizeCanvas();
+        if (state === 'perched') {
+          const tree = getTreeAnchor();
+          bird.x = tree.perchX;
+          bird.y = tree.perchY;
+        }
+      });
+
+      canvas.addEventListener('pointerdown', function () {
+        flap();
+      });
+
+      btnStart.addEventListener('click', function (e) {
+        e.stopPropagation();
+        flap();
+      });
+
+      btnRetry.addEventListener('click', function (e) {
+        e.stopPropagation();
+        resetGame();
+        flap();
+      });
+
+      btnRestart.addEventListener('click', function (e) {
+        e.stopPropagation();
+        resetGame();
+      });
+
+      btnSound.addEventListener('click', function (e) {
+        e.stopPropagation();
+        soundEnabled = !soundEnabled;
+        soundIcon.textContent = soundEnabled ? 'volume_up' : 'volume_off';
+      });
+
+      window.addEventListener('keydown', function (e) {
+        if (e.code === 'Space' || e.code === 'ArrowUp' || e.code === 'KeyW') {
+          e.preventDefault();
+          if (state === 'gameover') {
+            resetGame();
+            flap();
+          } else {
+            flap();
+          }
+        }
+        if (e.code === 'ArrowLeft' || e.code === 'KeyA') keys.left = true;
+        if (e.code === 'ArrowRight' || e.code === 'KeyD') keys.right = true;
+      });
+
+      window.addEventListener('keyup', function (e) {
+        if (e.code === 'ArrowLeft' || e.code === 'KeyA') keys.left = false;
+        if (e.code === 'ArrowRight' || e.code === 'KeyD') keys.right = false;
+      });
+
+      resizeCanvas();
+      resetGame();
+      requestAnimationFrame(loop);
+    })();
+  </script>
+
+
+</body></html>
